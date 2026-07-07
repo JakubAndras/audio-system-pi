@@ -1,0 +1,240 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						2,
+						3
+					],
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.6"
+					},
+					"projectIndex" : 0,
+					"source" : "."
+				},
+				{
+					"build" : "src",
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.6"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "src",
+					"targetIndexes" : 
+					[
+						4
+					]
+				},
+				{
+					"build" : "include",
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.6"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "include"
+				},
+				{
+					"build" : "examples",
+					"hasInstallRule" : true,
+					"minimumCMakeVersion" : 
+					{
+						"string" : "2.6"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "examples",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3
+					],
+					"name" : "iimav",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 3,
+					"id" : "cellular_automata::@714eac15f71a94114fdf",
+					"jsonFile" : "target-cellular_automata-Release-d7bd99ac198b0638b580.json",
+					"name" : "cellular_automata",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "copy_wav::@714eac15f71a94114fdf",
+					"jsonFile" : "target-copy_wav-Release-ca17bdcd3bac69a7be3b.json",
+					"name" : "copy_wav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "empty_project::@714eac15f71a94114fdf",
+					"jsonFile" : "target-empty_project-Release-4db5335065400946783e.json",
+					"name" : "empty_project",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "enumerate_devices::@714eac15f71a94114fdf",
+					"jsonFile" : "target-enumerate_devices-Release-1977bef5098b990e4fab.json",
+					"name" : "enumerate_devices",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "iimav::@145eef247bfb46b6828c",
+					"jsonFile" : "target-iimav-Release-c6b79efd216381ef2263.json",
+					"name" : "iimav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "playback_sine::@714eac15f71a94114fdf",
+					"jsonFile" : "target-playback_sine-Release-5e9c7f5b74ecc0ac8320.json",
+					"name" : "playback_sine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "playback_wav::@714eac15f71a94114fdf",
+					"jsonFile" : "target-playback_wav-Release-d9b600ad6331ac9f4c9b.json",
+					"name" : "playback_wav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "playthrough::@714eac15f71a94114fdf",
+					"jsonFile" : "target-playthrough-Release-ffcad35eccb75a50e2ba.json",
+					"name" : "playthrough",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "record_wav::@714eac15f71a94114fdf",
+					"jsonFile" : "target-record_wav-Release-83e6944905a07e6876fb.json",
+					"name" : "record_wav",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_drums::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_drums-Release-3cf53756ccd4c5871fbe.json",
+					"name" : "sdl_drums",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_drums_artnet::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_drums_artnet-Release-21563f76d134245b8a65.json",
+					"name" : "sdl_drums_artnet",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_frequency::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_frequency-Release-9455c0cea8659e69d4aa.json",
+					"name" : "sdl_frequency",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_spectrum::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_spectrum-Release-8d6de6655a97f485b8e1.json",
+					"name" : "sdl_spectrum",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_transform::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_transform-Release-a831594b764b7db45fd7.json",
+					"name" : "sdl_transform",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "sdl_window::@714eac15f71a94114fdf",
+					"jsonFile" : "target-sdl_window-Release-357d4b425fe46caec10d.json",
+					"name" : "sdl_window",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "visualization::@714eac15f71a94114fdf",
+					"jsonFile" : "target-visualization-Release-9c2bea277bce6c7d99de.json",
+					"name" : "visualization",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/pi/AudioSystemPi/iimavlib-master/build",
+		"source" : "/home/pi/AudioSystemPi/iimavlib-master"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 1
+	}
+}

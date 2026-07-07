@@ -1,0 +1,1 @@
+/bin/g++-10 -O3 -DNDEBUG -rdynamic CMakeFiles/cellular_automata.dir/cellular_automata.cpp.o -o ../bin/cellular_automata  -Wl,-rpath,/home/pi/AudioSystemPi/iimavlib-master/build/lib: ../lib/libiimav.so.1.1.0 -lasound -Wl,-Bstatic -lSDLmain -Wl,-Bdynamic -lSDL -lpthread 

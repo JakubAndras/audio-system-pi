@@ -1,0 +1,217 @@
+[
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/Utils.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/Utils.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/Utils.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AudioTypes.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AudioTypes.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AudioTypes.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AudioFilter.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AudioFilter.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AudioFilter.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AudioSink.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AudioSink.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AudioSink.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/WaveFile.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/WaveFile.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/WaveFile.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/WaveSource.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/WaveSource.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/WaveSource.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/WaveSink.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/WaveSink.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/WaveSink.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/SineMultiply.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/SineMultiply.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/SineMultiply.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/NullFilter.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/NullFilter.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/NullFilter.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Echo.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Echo.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Echo.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Delay.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Delay.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Delay.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Volume.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Volume.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Volume.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/ReverbByEcho.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/ReverbByEcho.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/ReverbByEcho.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Distortion.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Distortion.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Distortion.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Fuzz.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Fuzz.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Fuzz.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Overdrive.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Overdrive.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Overdrive.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/Reverb.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/Reverb.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/Reverb.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/CombFilter.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/CombFilter.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/CombFilter.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/AllPassFilter.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/AllPassFilter.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/AllPassFilter.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/filters/FIRFilter.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/filters/FIRFilter.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/filters/FIRFilter.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/video_ops.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/video_ops.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/video_ops.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/artnet/Socket.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/artnet/Socket.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/artnet/Socket.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/artnet/DatagramSocket.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/artnet/DatagramSocket.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/artnet/DatagramSocket.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/artnet/ARTNet.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/artnet/ARTNet.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/artnet/ARTNet.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AlsaDevice.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AlsaDevice.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AlsaDevice.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AlsaSink.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AlsaSink.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AlsaSink.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/AlsaSource.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/AlsaSource.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/AlsaSource.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/src",
+  "command": "/bin/g++-10 -Diimav_EXPORTS -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG -fPIC   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/iimav.dir/SDLDevice.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/src/SDLDevice.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/src/SDLDevice.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_frequency.dir/sdl_frequency.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_frequency.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_frequency.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/playback_wav.dir/playback_wav.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/playback_wav.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/playback_wav.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/enumerate_devices.dir/enumerate_devices.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/enumerate_devices.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/enumerate_devices.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/cellular_automata.dir/cellular_automata.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/cellular_automata.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/cellular_automata.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/record_wav.dir/record_wav.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/record_wav.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/record_wav.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/playback_sine.dir/playback_sine.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/playback_sine.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/playback_sine.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/copy_wav.dir/copy_wav.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/copy_wav.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/copy_wav.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_drums.dir/sdl_drums.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_drums.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_drums.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/playthrough.dir/playthrough.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/playthrough.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/playthrough.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_drums_artnet.dir/sdl_drums_artnet.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_drums_artnet.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_drums_artnet.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/empty_project.dir/empty_project.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/empty_project.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/empty_project.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_spectrum.dir/sdl_spectrum.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_spectrum.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_spectrum.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_transform.dir/sdl_transform.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_transform.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_transform.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/sdl_window.dir/sdl_window.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/sdl_window.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/sdl_window.cpp"
+},
+{
+  "directory": "/home/pi/AudioSystemPi/iimavlib-master/build/examples",
+  "command": "/bin/g++-10  -I/home/pi/AudioSystemPi/iimavlib-master/include -I/usr/include/SDL -O3 -DNDEBUG   -Wall -Wextra -pedantic -std=c++14 -o CMakeFiles/visualization.dir/visualization.cpp.o -c /home/pi/AudioSystemPi/iimavlib-master/examples/visualization.cpp",
+  "file": "/home/pi/AudioSystemPi/iimavlib-master/examples/visualization.cpp"
+}
+]
